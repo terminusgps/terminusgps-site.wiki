@@ -6,7 +6,8 @@
 
 ## Linux
 
-1. `git clone https://github.com/terminus-gps/terminusgps-site & cd terminusgps-site/`
+1. `git clone https://github.com/terminus-gps/terminusgps-site`
+1. `cd terminusgps-site/`
 1. `python -m venv .venv`
 1. `source .venv/bin/activate`
 1. `pip install -r requirements.txt`
