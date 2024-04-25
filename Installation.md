@@ -1,12 +1,10 @@
-## Linux
-
-### Requirements
+## Requirements
 
 1. `git`: Latest
 1. `python`: Minimum version 3.11
 1. `pyenv`: Latest
 
-### Install and run
+## Linux
 
 1. `git clone https://github.com/terminus-gps/terminusgps-site & cd terminusgps-site/`
 1. `python -m venv .venv`
